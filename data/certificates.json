@@ -1,0 +1,37 @@
+[
+  {
+    "title": "Sertifikasi Kompetensi BNSP - Otomasi Industri",
+    "issuer": "LSP Politeknik Negeri Semarang",
+    "year": "2025",
+    "description": "Tersertifikasi sebagai Teknisi Otomasi Industri. No. Reg: INA.C.248.00037.2025. Masa berlaku 3 tahun (hingga 2028).",
+    "certificatePdf": "docs/Sertifikasi_Kuliah.pdf"
+  },
+  {
+    "title": "Sertifikasi Kompetensi BNSP - Teknik Mekatronika",
+    "issuer": "LSP SMK Negeri 2 Wonogiri",
+    "year": "2023",
+    "description": "Tersertifikasi sebagai Teknisi Tingkat III Teknik Mekatronika. No. Reg: MEK.736.00001855.2023. ⚠️ Masa berlaku 3 tahun (telah berakhir pada 2026).",
+    "certificatePdf": "docs/Sertifikasi_SMK.pdf"
+  },
+  {
+    "title": "Pelatihan Perancangan & Pembuatan PCB",
+    "issuer": "PT Indomaker",
+    "year": "2024",
+    "description": "Menyelesaikan pelatihan tentang Perancangan dan Pembuatan PCB untuk Industri. Sertifikat pelatihan (tidak ada masa kedaluwarsa).",
+    "certificatePdf": "docs/Pelatihan_PCB.pdf"
+  },
+  {
+    "title": "Surat Keterangan Magang - PT Phapros Tbk",
+    "issuer": "PT Phapros Tbk, Semarang",
+    "year": "2025",
+    "description": "Menyelesaikan magang di Divisi Produksi, Departemen Utility (1 September - 19 Desember 2025). No. Surat: 012/S.Kt/SDM-PP/I/2026. Diterbitkan oleh Hilman Firmansyah, GM SDM & Umum.",
+    "certificatePdf": "docs/sk_phapros.pdf"
+  },
+  {
+    "title": "Surat Keterangan PKL - PT. Altra Multi Sandang",
+    "issuer": "PT. Altra Multi Sandang, Sragen",
+    "year": "2023",
+    "description": "Menyelesaikan Praktek Kerja Lapangan (PKL) di PT. Altra Multi Sandang (26 September 2022 - 24 Maret 2023). Program Keahlian: Teknik Mekatronika, SMK Negeri 2 Wonogiri. No. Surat: 003/SK-PKL/III/23. Diterbitkan oleh Heru Setyawan, S.Pd. (Kabag HRD & Umum).",
+    "certificatePdf": "docs/sk_altra.pdf"
+  }
+]

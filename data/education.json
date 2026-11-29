@@ -1,0 +1,16 @@
+[
+  {
+    "university": "Politeknik Negeri Semarang",
+    "logo": "images/polines-logo.png",
+    "major": "D3 Teknik Elektronika",
+    "year": "2023 - 2026",
+    "description": "IPK 3,52/4,00 (Sangat Memuaskan). Berfokus pada otomasi industri, pemrograman PLC, dan perancangan PCB. Menguasai sistem kendali, mikrokontroler, serta integrasi sensor."
+  },
+  {
+    "university": "SMK Negeri 2 Wonogiri",
+    "logo": "images/smk.png",
+    "major": "Teknik Mekatronika",
+    "year": "2019 - 2023 (4 Tahun)",
+    "description": "Menyelesaikan program pendidikan vokasi selama 4 tahun. Berfokus pada sistem kelistrikan, elektronika, otomasi industri, dan sistem kendali berbasis PLC. Memiliki pengetahuan dan keterampilan praktik dalam pengoperasian serta perawatan peralatan listrik dan elektronik, sistem pneumatik, sensor, mesin CNC, dan sistem robotika industri. Serta mempelajari penerapan Keselamatan dan Kesehatan Kerja (K3) di lingkungan industri."
+  }
+]

@@ -1,0 +1,42 @@
+{
+    "name": "Bella Kirana",
+    "greeting": "Halo, Selamat Datang di Portofolio Saya!",
+    "program": "D3 Teknik Elektronika",
+    "institution": "Politeknik Negeri Semarang",
+    "description": "Saya merupakan lulusan D3 Teknik Elektronika dari Politeknik Negeri Semarang dengan IPK 3,52/4,00 (Sangat Memuaskan). Memiliki pengetahuan di bidang otomasi industri, pemrograman PLC, perancangan PCB, sistem kendali, mikrokontroler, dan integrasi sensor. Saya memiliki Sertifikasi Kompetensi BNSP bidang Otomasi Industri dengan kualifikasi Teknisi Otomasi Industri (Industry Automation Engineer), serta sertifikat pelatihan perancangan dan pembuatan PCB untuk industri dari PT INDOMAKER.",
+    "descriptionExtra": "Saya memiliki pengalaman praktik di lingkungan industri melalui kegiatan magang di PT Phapros Tbk pada bidang utilitas dan PT Altra Multi Sandang pada bidang produksi, yang memberikan pemahaman mengenai sistem kelistrikan, audit energi, operasional mesin produksi, serta penerapan prosedur kerja di lingkungan industri. Saya merupakan pribadi yang disiplin, teliti, bertanggung jawab, dan mampu bekerja secara mandiri maupun dalam tim.",
+    "profileImage": "images/bellaaa.png",
+    "aboutImage": "images/wisuda.png",
+    "info": {
+        "nama": "Bella Kirana",
+        "tanggalLahir": "19 Desember 2003",
+        "lokasi": "Wonogiri, Jawa Tengah",
+        "gelar": "A.Md.T."
+    },
+    "email": "bkirana191203@gmail.com",
+    "phone": "+62 (895) 363-414341",
+    "socialMedia": [
+        { "platform": "GitHub", "url": "https://github.com/bellakiranaa" },
+        { "platform": "LinkedIn", "url": "https://www.linkedin.com/in/bella-kirana-0a8b05405" },
+        { "platform": "Instagram", "url": "https://instagram.com/bella_kiranaaa" }
+    ],
+    "cv": { "text": "Unduh CV", "file": "docs/CV_Bella.pdf", "icon": "fas fa-download" },
+    "skills": [
+          { "name": "Pemrograman PLC", "icon": "fas fa-industry", "percent": 85 },
+          { "name": "Mikrokontroler", "icon": "fas fa-microchip", "percent": 88 },
+          { "name": "Sensor dan Transduser", "icon": "fas fa-thermometer-half", "percent": 88 },
+          { "name": "Internet of Things (IoT)", "icon": "fas fa-network-wired", "percent": 82 },
+          { "name": "Sistem Pneumatik", "icon": "fas fa-gears", "percent": 80 },
+          { "name": "CNC Dasar", "icon": "fas fa-screwdriver-wrench", "percent": 75 },
+          { "name": "Desain dan Simulasi PCB", "icon": "fas fa-memory", "percent": 83 },
+          { "name": "Sistem Otomasi Industri", "icon": "fas fa-robot", "percent": 85 },
+          { "name": "Elektronika Analog & Digital", "icon": "fas fa-wave-square", "percent": 80 },
+          { "name": "Komponen Elektronika", "icon": "fas fa-diagram-project", "percent": 72 },
+          { "name": "Pengukuran Listrik & Instrumentasi", "icon": "fas fa-gauge-high", "percent": 85 },
+          { "name": "Elektronika Daya", "icon": "fas fa-plug", "percent": 90 },
+          { "name": "Sistem Kendali (Kontinu & Diskrit)", "icon": "fas fa-bullseye", "percent": 87 },
+          { "name": "Mesin Listrik", "icon": "fas fa-fan", "percent": 90 },
+          { "name": "Pengkondisian Sinyal", "icon": "fas fa-sliders", "percent": 88 },
+          { "name": "Perawatan dan Perbaikan", "icon": "fas fa-wrench", "percent": 90 }
+    ]
+}

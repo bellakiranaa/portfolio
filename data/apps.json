@@ -1,0 +1,31 @@
+{
+    "categories": [
+        {
+            "category": "Office & Produktivitas",
+            "icon": "fas fa-briefcase",
+            "apps": [
+                { "name": "Microsoft Word",       "icon": "images/apps/word.png" },
+                { "name": "Microsoft Excel",      "icon": "images/apps/excel.png" },
+                { "name": "Microsoft PowerPoint", "icon": "images/apps/powerpoint.png" },
+                { "name": "Google Drive",         "icon": "images/apps/drive.png" },
+                { "name": "Canva",                "icon": "images/apps/canva.png" }
+            ]
+        },
+        {
+            "category": "Elektronika & IoT",
+            "icon": "fas fa-microchip",
+            "apps": [
+                { "name": "Arduino IDE",        "icon": "images/apps/ide.png" },
+                { "name": "Node-RED",           "icon": "images/apps/node.png" },
+                { "name": "Proteus",            "icon": "images/apps/proteus.png" },
+                { "name": "CX-Programmer",      "icon": "fas fa-plug" },
+                { "name": "CX-Designer",        "icon": "fas fa-pen-ruler" },
+                { "name": "Eagle",              "icon": "images/apps/eagle.png" },
+                { "name": "EasyEDA",            "icon": "images/apps/eda.png" },
+                { "name": "MATLAB",             "icon": "images/apps/mat.png" },
+                { "name": "Visual Studio Code", "icon": "images/apps/vs.png" },
+                { "name": "Tinkercad",          "icon": "images/apps/cad.png" }
+            ]
+        }
+    ]
+}

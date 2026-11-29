@@ -1,0 +1,91 @@
+[
+  {
+    "title": "Tempat Sampah Pintar Berbasis Arduino Uno",
+    "year": "2025",
+    "fund": "Proyek Mahasiswa",
+    "partner": "Politeknik Negeri Semarang",
+    "role": "Pengembang Sistem Tertanam",
+    "description": "Merancang dan mengembangkan tempat sampah pintar berbasis Arduino Uno yang mengintegrasikan sensor ultrasonik dan aktuator servo. Sistem ini dapat membuka tutup tempat sampah secara otomatis ketika mendeteksi keberadaan pengguna serta memantau tingkat kepenuhan sampah untuk mendukung pengelolaan sampah yang lebih efisien.",
+    "image": "images/T4 sampah.png"
+  },
+  {
+    "title": "Celengan Pintar Berbasis IoT dengan Notifikasi Telegram",
+    "year": "2025",
+    "partner": "Politeknik Negeri Semarang",
+    "role": "Pengembang Sistem Tertanam",
+    "description": "Merancang dan mengembangkan celengan pintar berbasis Internet of Things (IoT) menggunakan mikrokontroler ESP32 dan sensor warna TCS3200. Sistem ini dapat mendeteksi uang kertas yang dimasukkan, mencatat data tabungan secara otomatis, serta mengirimkan notifikasi melalui Telegram secara real-time setiap kali uang dimasukkan.",
+    "image": "images/C.png"
+  },
+  {
+    "title": "Perancangan Panel Kontrol Boiler",
+    "year": "2025",
+    "fund": "Proyek Magang",
+    "partner": "PT Phapros Tbk, Semarang",
+    "role": "Magang Teknik Listrik",
+    "description": "Merancang panel kontrol boiler selama pelaksanaan magang di PT Phapros Tbk. Kegiatan meliputi pemilihan komponen kelistrikan, perancangan tata letak panel, pengawatan, serta integrasi sistem untuk mendukung pengoperasian boiler yang aman dan efisien.",
+    "image": "images/PANEL.png"
+  },
+  {
+    "title": "Sistem Pengeringan Ikan Asin Pintar Berbasis Arduino",
+    "year": "2025",
+    "fund": "Proyek Mahasiswa",
+    "partner": "Politeknik Negeri Semarang",
+    "role": "Pengembang Sistem Tertanam",
+    "description": "Merancang sistem pengeringan ikan asin pintar berbasis Arduino yang mengintegrasikan sensor suhu LM35, pemanas, dan kipas ventilasi. Mengembangkan antarmuka MATLAB GUI untuk pemantauan suhu, waktu pengeringan, status pemanas, dan pengoperasian kipas secara real-time.",
+    "image": "images/ASIN.png"
+  },
+  {
+    "title": "Inkubator Telur Puyuh Berbasis Arduino",
+    "year": "2025",
+    "fund": "Proyek Mahasiswa",
+    "partner": "Politeknik Negeri Semarang",
+    "role": "Pengembang Sistem Tertanam",
+    "description": "Merancang dan mengembangkan mesin penetas telur puyuh berbasis Arduino Uno yang dilengkapi dengan sensor suhu, sistem pemanas, dan layar LCD. Sistem ini memantau dan mengendalikan suhu penetasan secara otomatis untuk menjaga kondisi suhu yang sesuai selama proses penetasan telur.",
+    "image": "images/telur.png"
+  },
+  {
+    "title": "Sistem Pemantauan Ketinggian Air, Curah Hujan, dan Sedimen Sungai Berbasis IoT untuk Deteksi Dini Banjir",
+    "year": "2026",
+    "fund": "Proyek Akhir",
+    "partner": "Politeknik Negeri Semarang",
+    "role": "Pengembang Sistem Tertanam & Desainer Sistem IoT",
+    "description": "Merancang sistem pemantauan sungai berbasis IoT untuk deteksi dini banjir menggunakan ESP32 yang terintegrasi dengan sensor ultrasonik, rain gauge, dan load cell. Data pengukuran dikirim via protokol MQTT ke dashboard web SIMBAS untuk pemantauan real-time, analisis historis, dan notifikasi peringatan dini. Sistem ini juga dilengkapi mekanisme otomatis untuk pengambilan, pengeringan, dan pengukuran sampel sedimen.",
+    "image": "images/simbas.png"
+  },
+  {
+    "title": "Pemesinan dan Simulasi CNC",
+    "year": "2022",
+    "fund": "Proyek Akademik",
+    "partner": "SMK Negeri 2 Wonogiri",
+    "role": "Operator CNC",
+    "description": "Melaksanakan kegiatan pemesinan CNC, termasuk mengoperasikan dan menyimulasikan proses pembubutan untuk menghasilkan komponen dengan tingkat presisi tertentu. Mempelajari cara membaca gambar teknik, memahami parameter pemesinan, serta menyimulasikan jalur pergerakan pahat (toolpath) menggunakan perangkat lunak CNC/CAM. Memperoleh pengetahuan praktis mengenai pengoperasian mesin, penggunaan alat potong, dan proses manufaktur.",
+    "image": "images/cnc.png"
+  },
+  {
+    "title": "Sistem PLC dan Pneumatik",
+    "year": "2022",
+    "fund": "Proyek Akademik",
+    "partner": "SMK Negeri 2 Wonogiri",
+    "role": "Programmer PLC",
+    "description": "Melaksanakan praktik pemrograman PLC menggunakan Omron CP1E yang terintegrasi dengan komponen pneumatik, sensor, dan aktuator. Membuat program Ladder Diagram untuk mengendalikan pergerakan silinder pneumatik dan menjalankan operasi secara berurutan. Melakukan pengawatan kelistrikan, konfigurasi rangkaian pneumatik, serta pengujian fungsi sistem untuk memahami penerapan otomasi industri berbasis PLC.",
+    "image": "images/plc-pneumatic.png"
+  },
+  {
+    "title": "Troubleshooting Sistem Pneumatik",
+    "year": "2022",
+    "fund": "Pelatihan Praktis",
+    "partner": "SMK Negeri 2 Wonogiri",
+    "role": "Teknisi Troubleshooting Pneumatik",
+    "description": "Melakukan praktik pemecahan masalah pada sistem pneumatik dengan mengidentifikasi dan memperbaiki gangguan pada rangkaian pneumatik yang telah dirakit. Kegiatan ini meliputi penelusuran koneksi rangkaian, pemeriksaan komponen pneumatik, serta identifikasi kesalahan konfigurasi katup dan selang. Menyelesaikan proses pemecahan masalah dalam batas waktu 30 menit untuk mengembalikan sistem ke kondisi operasional normal. Kegiatan ini mengembangkan kemampuan pemecahan masalah, analisis, dan penanganan gangguan teknis.",
+    "image": "images/pneumatic-troubleshooting.png"
+  },
+  {
+    "title": "Sistem Otomasi PLC dan Pneumatik",
+    "year": "2022",
+    "fund": "Proyek Akademik",
+    "partner": "SMK Negeri 2 Wonogiri",
+    "role": "Programmer PLC & Pengembang Sistem Otomasi",
+    "description": "Mengembangkan dan menguji sistem otomasi industri terintegrasi yang menggabungkan pemrograman PLC dan sistem kendali pneumatik. Melakukan konfigurasi aktuator pneumatik, sensor, dan komponen kendali untuk menjalankan proses secara otomatis. Menerapkan logika kendali untuk mengoordinasikan pergerakan aktuator dan memastikan sistem beroperasi sesuai urutan yang telah dirancang. Memperoleh pengalaman praktis dalam bidang otomasi berbasis PLC, kendali pneumatik, dan integrasi sistem industri.",
+    "image": "images/plc-automation.png"
+  }
+]

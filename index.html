@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bella Kirana - Portofolio Teknik Elektronika</title>
+    <link rel="icon" type="image/x-icon" href="images/favicon.ico">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500;1,600&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <!-- ============ NAVBAR ============ -->
+    <header class="navbar" id="navbar">
+        <div class="nav-container">
+            <a href="#beranda" class="brand">Bella Kirana</a>
+            <button class="nav-toggle" id="navToggle" aria-label="Menu"><i class="fas fa-bars"></i></button>
+            <nav class="nav-menu" id="navMenu">
+                <a href="#beranda" class="nav-link active">Beranda</a>
+                <a href="#tentang" class="nav-link">Tentang</a>
+                <a href="#keahlian" class="nav-link">Keahlian</a>
+                <a href="#aplikasi" class="nav-link">Aplikasi</a>
+                <a href="#pengalaman" class="nav-link">Pengalaman</a>
+                <a href="#pendidikan" class="nav-link">Pendidikan</a>
+                <a href="#sertifikat" class="nav-link">Sertifikat</a>
+                <a href="#proyek" class="nav-link">Proyek</a>
+                <a href="#kontak" class="nav-link">Kontak</a>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <!-- ============ HERO / BERANDA ============ -->
+        <section id="beranda" class="hero">
+            <div class="container hero-grid">
+                <div class="hero-text">
+                    <span class="pill-badge light" id="hero-greeting">Halo, Selamat Datang di Portofolio Saya!</span>
+                    <h1 class="hero-title">Saya <em id="hero-name">Bella Kirana</em></h1>
+                    <p class="hero-subtitle">
+                        <strong id="hero-program">D3 Teknik Elektronika</strong>
+                        <span class="dash">—</span>
+                        <span id="hero-campus">Politeknik Negeri Semarang</span>
+                    </p>
+                    <div class="hero-actions">
+                        <a href="#proyek" class="btn btn-primary"><i class="fas fa-rocket"></i> Lihat Proyek</a>
+                        <a href="#kontak" class="btn btn-outline"><i class="fas fa-paper-plane"></i> Hubungi Saya</a>
+                    </div>
+                    <div class="hero-social" id="hero-social"></div>
+                </div>
+                <div class="hero-image-wrap">
+                    <img id="profile-pic" src="" alt="Foto Profil Bella Kirana" class="hero-image">
+                </div>
+            </div>
+        </section>
+
+        <!-- ============ TENTANG ============ -->
+        <section id="tentang" class="section">
+            <div class="container">
+                <div class="section-head">
+                    <span class="pill-badge">Tentang Saya</span>
+                    <h2>Mengenal <em>Lebih Dekat</em></h2>
+                </div>
+                <div class="about-grid">
+                    <div class="about-photo">
+                        <img id="about-pic" src="" alt="Foto Bella Kirana">
+                    </div>
+                    <div class="about-content">
+                        <p id="about-desc-1"></p>
+                        <p id="about-desc-2"></p>
+                        <div class="info-grid">
+                            <div class="info-card">
+                                <span class="info-label"><i class="fas fa-user"></i> Nama</span>
+                                <span class="info-value" id="info-nama"></span>
+                            </div>
+                            <div class="info-card">
+                                <span class="info-label"><i class="fas fa-cake-candles"></i> Tanggal Lahir</span>
+                                <span class="info-value" id="info-lahir"></span>
+                            </div>
+                            <div class="info-card">
+                                <span class="info-label"><i class="fas fa-location-dot"></i> Lokasi</span>
+                                <span class="info-value" id="info-lokasi"></span>
+                            </div>
+                            <div class="info-card">
+                                <span class="info-label"><i class="fas fa-graduation-cap"></i> Gelar</span>
+                                <span class="info-value" id="info-gelar"></span>
+                            </div>
+                        </div>
+                        <a href="#" id="cv-download" class="btn btn-primary" download><i class="fas fa-download"></i> Unduh CV</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ============ KEAHLIAN ============ -->
+        <section id="keahlian" class="section">
+            <div class="container">
+                <div class="section-head">
+                    <span class="pill-badge">Keahlian Saya</span>
+                    <h2>Keahlian <em>Teknis</em></h2>
+                </div>
+                <div class="skills-grid" id="skills-grid"></div>
+            </div>
+        </section>
+
+        <!-- ============ APLIKASI ============ -->
+        <section id="aplikasi" class="section">
+            <div class="container">
+                <div class="section-head">
+                    <span class="pill-badge">Perangkat Lunak</span>
+                    <h2>Penguasaan <em>Aplikasi</em></h2>
+                </div>
+                <div id="apps-container"></div>
+            </div>
+        </section>
+
+        <!-- ============ PENGALAMAN ============ -->
+        <section id="pengalaman" class="section">
+            <div class="container">
+                <div class="section-head">
+                    <span class="pill-badge">Riwayat Kerja</span>
+                    <h2><em>Pengalaman</em></h2>
+                </div>
+                <div class="timeline" id="experience-list"></div>
+            </div>
+        </section>
+
+        <!-- ============ PENDIDIKAN ============ -->
+        <section id="pendidikan" class="section">
+            <div class="container">
+                <div class="section-head">
+                    <span class="pill-badge">Riwayat Pendidikan</span>
+                    <h2><em>Pendidikan</em></h2>
+                </div>
+                <div class="timeline" id="education-list"></div>
+            </div>
+        </section>
+
+        <!-- ============ SERTIFIKAT ============ -->
+        <section id="sertifikat" class="section">
+            <div class="container">
+                <div class="section-head">
+                    <span class="pill-badge">Prestasi & Lisensi</span>
+                    <h2><em>Sertifikat</em></h2>
+                </div>
+                <div class="certificates-grid" id="certificates-grid"></div>
+            </div>
+        </section>
+
+        <!-- ============ PROYEK ============ -->
+        <section id="proyek" class="section">
+            <div class="container">
+                <div class="section-head">
+                    <span class="pill-badge">Portofolio</span>
+                    <h2>Proyek & <em>Penelitian</em></h2>
+                </div>
+                <div class="projects-grid" id="projects-grid"></div>
+            </div>
+        </section>
+
+        <!-- ============ KONTAK (LAYOUT 2 KOLOM) ============ -->
+        <section id="kontak" class="section">
+            <div class="container">
+                <div class="section-head">
+                    <span class="pill-badge">Kontak</span>
+                    <h2>Mari <em>Terhubung</em></h2>
+                </div>
+
+                <div class="contact-layout">
+                    <!-- KARTU INFO -->
+                    <div class="contact-info-card">
+                        <h3>Hubungi Saya</h3>
+                        <div class="contact-info-list">
+                            <div class="contact-info-item">
+                                <div class="contact-info-icon"><i class="fas fa-envelope"></i></div>
+                                <div class="contact-info-text">
+                                    <span class="contact-info-label">Email</span>
+                                    <a id="contact-email" href="#">-</a>
+                                </div>
+                            </div>
+                            <div class="contact-info-item">
+                                <div class="contact-info-icon"><i class="fas fa-phone"></i></div>
+                                <div class="contact-info-text">
+                                    <span class="contact-info-label">Telepon</span>
+                                    <a id="contact-phone" href="#">-</a>
+                                </div>
+                            </div>
+                            <div class="contact-info-item">
+                                <div class="contact-info-icon"><i class="fas fa-location-dot"></i></div>
+                                <div class="contact-info-text">
+                                    <span class="contact-info-label">Lokasi</span>
+                                    <span id="contact-location">-</span>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="contact-social" id="contact-social"></div>
+                    </div>
+
+                    <!-- FORM PESAN -->
+                    <div class="contact-form-card">
+                        <form id="contactForm" novalidate>
+                            <div class="form-row">
+                                <div class="form-group">
+                                    <label for="cf-name">Nama Lengkap</label>
+                                    <input type="text" id="cf-name" name="name" placeholder="Nama Anda" required>
+                                </div>
+                                <div class="form-group">
+                                    <label for="cf-email">Email</label>
+                                    <input type="email" id="cf-email" name="email" placeholder="email@anda.com" required>
+                                </div>
+                            </div>
+                            <div class="form-group">
+                                <label for="cf-subject">Subjek</label>
+                                <input type="text" id="cf-subject" name="subject" placeholder="Tentang apa?" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="cf-message">Pesan</label>
+                                <textarea id="cf-message" name="message" rows="5" placeholder="Ceritakan tentang proyek atau ide Anda..." required></textarea>
+                            </div>
+                            <button type="submit" class="btn btn-primary btn-block">
+                                <i class="fas fa-paper-plane"></i> Kirim Pesan
+                            </button>
+                            <p class="form-status" id="formStatus"></p>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; <span id="current-year"></span> Bella Kirana — Portofolio Teknik Elektronika. All Rights Reserved.</p>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>

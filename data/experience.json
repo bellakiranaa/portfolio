@@ -1,0 +1,18 @@
+[
+  {
+    "company": "PT Phapros Tbk, Semarang",
+    "logo": "images/Phapros.png",
+    "position": "Intern - Produksi Departemen Utility",
+    "year": "September - Desember 2025",
+    "type": "Magang Industri",
+    "description": "• Melaksanakan kegiatan audit energi pada sistem kelistrikan Gedung TTD dan Gedung TTSK.<br>• Melakukan pengukuran dan pemantauan konsumsi energi menggunakan alat ukur Kyoritsu dan perangkat lunak KEW.<br>• Melakukan evaluasi penggunaan energi listrik serta menyusun laporan hasil audit energi.<br>• Ikut serta merancang panel sistem boiler."
+  },
+  {
+    "company": "PT Altra Multi Sandang, Sragen",
+    "logo": "images/altra.png",
+    "position": "Intern - Operator Produksi",
+    "year": "September 2022 - Maret 2023",
+    "type": "Magang Industri",
+    "description": "• Mengoperasikan mesin rajut (knitting machine) dalam kegiatan produksi dengan sistem kerja bergiliran (shift).<br>• Melakukan pemeriksaan rutin terhadap kondisi mesin produksi.<br>• Memastikan proses produksi berjalan sesuai Standar Operasional Prosedur (SOP).<br>• Menjaga kualitas hasil produksi dan kelancaran proses operasional."
+  }
+]
